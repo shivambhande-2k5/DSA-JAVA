@@ -1,0 +1,19 @@
+
+
+   🔴 HOW TO CHECK IF THE ARRAY IS IN ASCENDING ORDER OR DESCENDING ORDER --> 
+
+        arr = { 12,42,54,66,86,99 }
+
+            We need to compare to numbers 
+            lets assume [12,42] --> If first < second = Ascending order 
+                                    else descending 
+                                    BUT THEIR IS A PROBLEM ,
+                                                    WHAT IF THE FIRST AND SECOND NUMBER BE LIKE [12,12]
+                                                    THEN WE CANT UNDERSTAND WHETHER IT IS ASCENDING OR DESCENDING
+
+
+    ANSWER --> SO THAT WE WILL DIRECTLY COMAPRE BETWEEN THE FIRST AND THE LAST NUMBER OF THE ARRAY 
+
+                IF START (12) < END (99) = ASCENDING
+                   ELSE DESCENDING ORDER              
+                                    

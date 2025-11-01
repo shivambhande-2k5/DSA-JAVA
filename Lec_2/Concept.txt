@@ -1,0 +1,41 @@
+   
+   Suppose an array which is sorted ,
+
+      arr = {1,4,9,10,14,15,20} ;
+      int target = 15 ;
+
+      array[0] = 1  <-- (START)           It contains 7 elements 
+      array[1] = 4
+      array[2] = 9              
+      array[3] = 10
+      array[4] = 14
+      array[5] = 15
+      array[6] = 20 <-- (END)
+
+        STEP 1 : find the middle term of the array that is (START + END / 2) = 0 + 6 / 2  = 3 
+
+        arr[3] -->  Middle term 
+
+        STEP 2 : Check for 
+                    target > middle term --> check for right side 
+                    target < middle term --> check for left side 
+
+                    So in this question, target > middle term
+
+                    check for {14,15,20}
+
+                    array[4] = 14 <-- (START)
+                    array[5] = 15
+                    array[6] = 20 <-- (END)
+
+                    again find the middle term for this part of array ,
+                        that is --> 4+6 / 2 = 5
+
+                    arr[5] -->  Middle term 
+
+                        CHECK IF THE TARGET > MIDDLE NUMBER OR TARGET < MIDDLE NUMBER 
+
+    
+     ANSWER --->  Here the middle term is the required target so Answer will be arr[5].
+
+

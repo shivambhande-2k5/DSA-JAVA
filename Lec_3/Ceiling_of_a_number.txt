@@ -1,0 +1,44 @@
+
+
+CEILING OF A NUMBER : 
+
+        Lets assume an array  = [ 2,4,6,8,9,12,14,18,19 ]
+
+    🤔 and we know that IF A SORTED ARRAY IS GIVEN THEN WE HAVE TO USE " BINARY SEARCH " 
+
+    so ceiling of a number is nothing but if the target is present in the array then return it out 
+    if its not then return the smallest number which is greater than the target !!
+
+    int[] array = {2, 3, 5, 9, 14, 16, 18};
+    int target = 15 ;
+    OUTPUT  = 8 
+
+    USING BINARY SEARCH : 
+
+        at first while condition is start <= end 
+        it means that search till start and end becomes equal or start is less than end 
+        
+        here start = 0
+             end = 6
+
+            mid term becomes =( start + end )/ 2 -- > 3.
+
+        target > mid term value ---> 15 > 9 [SO, START = MID + 1 WILL EXECUTE ...]
+
+       -START = 4
+       -END   = 6
+       -MID = (4+6)/2 = 5 
+
+        Now , target < mid ---> 15 < 16 [SO, END = MID - 1 WILL EXECUTE ...] 
+
+       -START = 4
+       -END   = mid - 1 = 5-1 = 4
+
+        NOW , MY START , END AND MID BECOMES 4 (14)
+
+        BUT MY TARGET > MID --> 15 > 14  --> SO , START = MID + 1 WILL EXECUTE
+
+       -START = 5
+       -END   = 4
+
+       SO to return the ceiling number of array we return start ; 😀
